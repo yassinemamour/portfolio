@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like Magic | Portfolio</title>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      margin: 0; padding: 0;
+      background: #000; color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                  url('https://picsum.photos/1200/600?blur') center/cover;
+      color: #FFD700;
+      animation: fadeIn 2s ease;
+    }
+    header h1 {
+      font-size: 3em; margin: 0;
+      animation: slideDown 1.5s ease;
+    }
+    header p {
+      font-size: 1.2em; opacity: 0.9;
+      animation: fadeIn 3s ease;
+    }
+    nav {
+      background: #111;
+      text-align: center;
+      padding: 12px;
+      position: sticky; top: 0; z-index: 1000;
+    }
+    nav a {
+      color: #FFD700;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #fff; }
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #FFD700; text-align: center; margin-bottom: 40px; }
+    .services, .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.4s ease;
+      animation: fadeUp 1.5s ease;
+    }
+    .card:hover { transform: translateY(-8px) scale(1.02); }
+    .card img { width: 100%; border-radius: 12px; }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #888;
+    }
+    lottie-player { width:120px; height:120px; margin:auto; }
+    /* WhatsApp button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      z-index: 10000;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      background: #20b955;
+    }
+    /* Animations */
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+    @keyframes slideDown { from {transform:translateY(-50px);opacity:0;} to {transform:translateY(0);opacity:1;} }
+    @keyframes fadeUp { from {transform:translateY(40px);opacity:0;} to {transform:translateY(0);opacity:1;} }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Like Magic ✨</h1>
+    <p>Photographie • Montage Vidéo • Drone Shots</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2>Nos Services</h2>
+    <div class="services">
+      <div class="card">
+        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_w51pcehl.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <h3 style="color:#FFD700;">📸 Photographie</h3>
+        <p>Séances photo pour mariages, événements et shootings artistiques.</p>
+      </div>
+      <div class="card">
+        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_5ngs2ksb.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <h3 style="color:#FFD700;">🎬 Montage Vidéo</h3>
+        <p>Création de vidéos en 4K avec des effets cinématographiques.</p>
+      </div>
+      <div class="card">
+        <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_sSF6EG.json" background="transparent" speed="1" loop autoplay></lottie-player>
+        <h3 style="color:#FFD700;">🚁 Prises de vue Drone</h3>
+        <p>Captures aériennes spectaculaires pour donner une nouvelle dimension à vos projets.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="gallery">
+      <div class="card"><img src="https://picsum.photos/400/300?random=1" alt="Projet 1"></div>
+      <div class="card"><img src="https://picsum.photos/400/300?random=2" alt="Projet 2"></div>
+      <div class="card"><img src="https://picsum.photos/400/300?random=3" alt="Projet 3"></div>
+      <div class="card"><img src="https://picsum.photos/400/300?random=4" alt="Projet 4"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📱 <span style="color:#FFD700;">0661732174</span></p>
+    <p>📧 <span style="color:#FFD700;">cppkech2020@gmail.com</span></p>
+    <p>📍 Marrakech - Maroc</p>
+  </section>
+
+  <footer>
+    © 2025 Like Magic - Tous droits réservés
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/212661732174" class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+</html
